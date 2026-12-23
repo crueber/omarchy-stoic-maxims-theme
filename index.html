@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Stoic Maxims for Omarchy — Live 4K Animated Gallery</title>
+<meta property="og:title" content="Stoic Maxims for Omarchy" />
+<meta property="og:description" content="Seven Stoic maxims etched into parchment, bronze, papyrus, and wax — five fire-etched reveals and two chisel-carved reveals inspired by Marcus Aurelius, Seneca, and Epictetus." />
+<meta property="og:image" content="https://crueber.github.io/omarchy-stoic-maxims-theme/screenshots/social-preview.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://crueber.github.io/omarchy-stoic-maxims-theme/screenshots/social-preview.png" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<style>
+  :root { --bg:#0d0a08; --dark-bg:#080605; --darker-bg:#040303; --lighter-bg:#1e1612; --sel:#3a2418; --fg:#f1e6d4; --dark-fg:#b8a894; --bright-fg:#fff6e7; --accent:#e8a54b; --red:#e25d4f; --cyan:#6fc8c2; --border:#2e2938; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--dark-bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif; line-height:1.5; }
+  body::before { content:""; display:block; height:4px; background:linear-gradient(90deg,var(--accent),var(--red)); }
+  .wrap { max-width:1720px; margin:0 auto; padding:28px 24px 64px; }
+  header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:16px; padding-bottom:20px; border-bottom:1px solid var(--border); margin-bottom:24px; }
+  h1 { margin:0; font-family:"Cormorant Garamond",Georgia,serif; font-size:clamp(32px,4vw,46px); color:var(--bright-fg); }
+  h1 em { color:var(--accent); font-style:italic; }
+  .sub { margin:6px 0 0; font-size:13.5px; color:var(--dark-fg); max-width:720px; }
+  .tb { display:flex; flex-wrap:wrap; gap:8px; align-items:center; width:100%; }
+  button,a.btn { font-family:"JetBrains Mono",monospace; font-size:12px; border-radius:8px; padding:8px 13px; cursor:pointer; text-decoration:none; white-space:nowrap; flex-shrink:0; }
+  .bp { background:var(--accent); color:var(--darker-bg); border:1px solid var(--accent); font-weight:600; }
+  .bg { background:var(--bg); color:var(--fg); border:1px solid var(--border); }
+  .grp { display:inline-flex; background:var(--bg); border:1px solid var(--border); border-radius:8px; overflow:hidden; }
+  .grp button { background:transparent; color:var(--dark-fg); border:none; border-radius:0; padding:8px 11px; }
+  .grp button.active { background:var(--sel); color:var(--accent); }
+  .gal { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-bottom:34px; }
+  .gal.l4 { grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; } .gal.l1 { grid-template-columns:1fr; max-width:1100px; margin-inline:auto; }
+  @media (max-width:720px) { .gal,.gal.l4,.gal.l1 { grid-template-columns:1fr; } }
+  .card { background:var(--bg); border:1px solid var(--border); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
+  .media { position:relative; aspect-ratio:16/9; background:var(--darker-bg); cursor:zoom-in; }
+  .media video { width:100%; height:100%; object-fit:cover; display:block; }
+  .pi,.pt { position:absolute; top:10px; font-family:"JetBrains Mono",monospace; font-size:11px; font-weight:600; padding:3px 8px; border-radius:6px; background:rgba(13,12,16,.84); border:1px solid rgba(255,255,255,.14); pointer-events:none; }
+  .pi { left:10px; } .pt { right:10px; color:var(--accent); } .pt.loop { color:var(--cyan); }
+  .meta { padding:14px 16px; } .meta h3 { margin:0 0 4px; font-family:"Cormorant Garamond",Georgia,serif; font-size:22px; color:var(--bright-fg); }
+  .meta p { margin:2px 0; font-size:12.5px; color:var(--dark-fg); }
+  .low { display:grid; grid-template-columns:1.25fr 1fr; gap:20px; }
+  @media (max-width:1020px) { .low { grid-template-columns:1fr; } }
+  .pan { background:var(--bg); border:1px solid var(--border); border-radius:13px; padding:18px; }
+  .pan h2 { margin:0 0 12px; font-family:"Cormorant Garamond",Georgia,serif; font-size:24px; color:var(--bright-fg); }
+  .pan img { width:100%; border-radius:9px; border:1px solid var(--border); display:block; cursor:zoom-in; }
+  .ib { background:var(--darker-bg); border:1px solid var(--border); border-radius:9px; padding:12px 14px; display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:16px; }
+  .ib pre { margin:0; font-family:"JetBrains Mono",monospace; font-size:12px; overflow-x:auto; }
+  .sws { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; }
+  .swb { background:var(--lighter-bg); border:1px solid var(--border); border-radius:8px; padding:7px 9px; display:flex; align-items:center; gap:8px; color:var(--fg); text-align:left; }
+  .dot { width:16px; height:16px; border-radius:4px; border:1px solid rgba(255,255,255,.22); flex-shrink:0; }
+  .lb { position:fixed; inset:0; z-index:100; background:rgba(8,7,10,.95); display:none; flex-direction:column; align-items:center; justify-content:center; padding:20px; }
+  .lb.open { display:flex; } .lb video,.lb img { max-width:94vw; max-height:76vh; border-radius:10px; border:1px solid var(--border); }
+  .toast { position:fixed; bottom:22px; right:22px; z-index:130; background:var(--accent); color:var(--darker-bg); font-family:"JetBrains Mono",monospace; font-size:12px; font-weight:600; padding:9px 15px; border-radius:8px; opacity:0; transition:opacity .2s; pointer-events:none; }
+  .toast.show { opacity:1; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>Stoic Maxims <em>for Omarchy</em></h1><p class="sub">Seven Stoic maxims etched into parchment, bronze, papyrus, and wax — five fire-etched reveals and two chisel-carved reveals inspired by Marcus Aurelius, Seneca, and Epictetus.</p></div>
+    <div class="tb">
+      <button class="bp" id="bRep">&#8635; Replay All in Sync</button>
+      <button class="bg" id="bPau">&#9208; Pause All</button>
+      <div class="grp"><button class="active" data-l="2">2-Col</button><button data-l="4">4-Col</button><button data-l="1">1-Col</button></div>
+      <div class="grp"><button class="active" data-q="web">Fast Grid</button><button data-q="4k">4K Grid</button></div>
+      <a class="btn bg" href="https://github.com/crueber/omarchy-stoic-maxims-theme" target="_blank" rel="noopener">GitHub &#8599;</a>
+    </div>
+  </header>
+  <section class="gal" id="gal"></section>
+  <section class="low">
+    <div class="pan"><h2>Desktop Preview</h2><img id="prevImg" src="preview.png" alt="Stoic Maxims desktop preview" /></div>
+    <div class="pan">
+      <h2>Install &amp; Palette</h2>
+      <div class="ib"><pre>omarchy theme install https://github.com/crueber/omarchy-stoic-maxims-theme
+omarchy theme set "Stoic Maxims"</pre><button class="bp" id="bIns">Copy</button></div>
+      <div class="sws" id="sws"></div>
+    </div>
+  </section>
+</div>
+<div class="lb" id="lb"><div id="lbS"></div><div style="margin-top:12px;display:flex;gap:8px"><button class="bg" id="lbP">&larr; Prev</button><button class="bg" id="lbN">Next &rarr;</button><button class="bp" id="lbC">&#10005; Close</button></div></div>
+<div class="toast" id="toast">Copied!</div>
+<script>
+const SCENES=[{"idx": "01", "title": "1. Dyed by Thought", "sub": "Chiaroscuro Still Life", "type": "intro", "label": "Intro · 6s", "quote": "“The soul becomes dyed with the color of its thoughts.”", "desc": "A procedural flame front sweeps across the blank parchment in reading order, igniting each line of lettering into molten gold with licking flame tongues and rising embers before it cools to ink.", "still": "backgrounds/1-dyed-by-thought.webp", "web": "screenshots/web/1-dyed-by-thought.mp4", "hd4k": "backgrounds/intros/1-dyed-by-thought.mp4"}, {"idx": "02", "title": "2. Right and True", "sub": "Chiaroscuro Still Life", "type": "intro", "label": "Intro · 6s", "quote": "“If it is not right, do not do it; if it is not true, do not say it.”", "desc": "A glinting chisel cuts the inscription into the blank blackened bronze tablet line by line; gold, bronze, and verdigris chips spray from the moving cut and fade away as the gilded grooves appear.", "still": "backgrounds/2-right-and-true.webp", "web": "screenshots/web/2-right-and-true.mp4", "hd4k": "backgrounds/intros/2-right-and-true.mp4"}, {"idx": "03", "title": "3. More in Imagination", "sub": "Chiaroscuro Still Life", "type": "intro", "label": "Intro · 6s", "quote": "“We suffer more often in imagination than in reality.”", "desc": "A wavering fire front traces Seneca’s letter into the blank parchment, each letter glowing molten beneath licking flame tongues and drifting embers as the rain-blue desk stays still.", "still": "backgrounds/3-more-in-imagination.webp", "web": "screenshots/web/3-more-in-imagination.mp4", "hd4k": "backgrounds/intros/3-more-in-imagination.mp4"}, {"idx": "04", "title": "4. An Act of Courage", "sub": "Chiaroscuro Still Life", "type": "intro", "label": "Intro · 6s", "quote": "“Sometimes even to live is an act of courage.”", "desc": "Fire sweeps the weathered scroll line by line, flaring over every letter as it is etched and trailing embers past the low candle before cooling to dark ink.", "still": "backgrounds/4-act-of-courage.webp", "web": "screenshots/web/4-act-of-courage.mp4", "hd4k": "backgrounds/intros/4-act-of-courage.mp4"}, {"idx": "05", "title": "5. As Is a Tale", "sub": "Chiaroscuro Still Life", "type": "intro", "label": "Intro · 6s", "quote": "“As is a tale, so is life: not how long it is, but how good it is, is what matters.”", "desc": "Flames work across the right-hand codex page line by line while the left page stays blank and softly ruled, each newly etched word burning gold before settling.", "still": "backgrounds/5-as-is-a-tale.webp", "web": "screenshots/web/5-as-is-a-tale.mp4", "hd4k": "backgrounds/intros/5-as-is-a-tale.mp4"}, {"idx": "06", "title": "6. No Great Thing Suddenly", "sub": "Chiaroscuro Still Life", "type": "intro", "label": "Intro · 6s", "quote": "“No great thing is created suddenly.”", "desc": "Flickering fire runs along the tilted lines of the blank papyrus, leaving glowing molten lettering, licking flame tongues, and rising sparks beside the figs and bronze bowl.", "still": "backgrounds/6-no-great-thing-suddenly.webp", "web": "screenshots/web/6-no-great-thing-suddenly.mp4", "hd4k": "backgrounds/intros/6-no-great-thing-suddenly.mp4"}, {"idx": "07", "title": "7. First Say to Yourself", "sub": "Chiaroscuro Still Life", "type": "intro", "label": "Intro · 6s", "quote": "“First say to yourself what you would be; and then do what you have to do.”", "desc": "A bright cut glides across the angled black tablet line by line, throwing charcoal-stone flakes and golden flecks from the advancing groove; the chips vanish as each gold letter appears.", "still": "backgrounds/7-first-say-to-yourself.webp", "web": "screenshots/web/7-first-say-to-yourself.mp4", "hd4k": "backgrounds/intros/7-first-say-to-yourself.mp4"}], PAL=[{"name": "background", "hex": "#0d0a08"}, {"name": "selection", "hex": "#3a2418"}, {"name": "foreground", "hex": "#f1e6d4"}, {"name": "accent", "hex": "#e8a54b"}, {"name": "red", "hex": "#e25d4f"}, {"name": "orange", "hex": "#e89245"}, {"name": "yellow", "hex": "#f2c76e"}, {"name": "green", "hex": "#7fc79a"}, {"name": "cyan", "hex": "#6fc8c2"}, {"name": "blue", "hex": "#7ea6cf"}, {"name": "magenta", "hex": "#c184c8"}, {"name": "brown", "hex": "#b78a5d"}]; let q="web", paused=false, lbI=0;
+function toast(m){toastEl.textContent=m;toastEl.classList.add("show");setTimeout(()=>toastEl.classList.remove("show"),1800);}
+const toastEl=document.getElementById("toast");
+gal.innerHTML=SCENES.map((s,i)=>`<article class="card"><div class="media" data-i="${i}"><video autoplay muted loop playsinline preload="auto" poster="${s.still}" src="${s.web}"></video><span class="pi">${s.idx}</span><span class="pt ${s.type}">${s.label}</span></div><div class="meta"><h3>${s.title}</h3><p>${s.desc}</p></div></article>`).join("");
+gal.querySelectorAll(".media").forEach(e=>e.onclick=()=>openLb(Number(e.dataset.i)));
+sws.innerHTML=PAL.map(p=>`<button class="swb" data-h="${p.hex}"><span class="dot" style="background:${p.hex}"></span><span style="font-size:11px">${p.name}<br><span style="color:var(--dark-fg)">${p.hex}</span></span></button>`).join("");
+sws.querySelectorAll(".swb").forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(b.dataset.h).catch(()=>{});toast("Copied "+b.dataset.h);});
+bIns.onclick=()=>{navigator.clipboard.writeText('omarchy theme install https://github.com/crueber/omarchy-stoic-maxims-theme\nomarchy theme set "Stoic Maxims"').catch(()=>{});toast("Copied install commands!");};
+bRep.onclick=()=>gal.querySelectorAll("video").forEach(v=>{v.currentTime=0;v.play().catch(()=>{});});
+bPau.onclick=()=>{paused=!paused;gal.querySelectorAll("video").forEach(v=>paused?v.pause():v.play().catch(()=>{}));bPau.innerHTML=paused?"&#9654; Play All":"&#9208; Pause All";};
+document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-l]").forEach(x=>x.classList.toggle("active",x===b));gal.className="gal"+(b.dataset.l==="4"?" l4":b.dataset.l==="1"?" l1":"");});
+document.querySelectorAll("[data-q]").forEach(b=>b.onclick=()=>{if(q===b.dataset.q)return;q=b.dataset.q;document.querySelectorAll("[data-q]").forEach(x=>x.classList.toggle("active",x===b));gal.querySelectorAll(".card").forEach((c,i)=>{const v=c.querySelector("video"),t=v.currentTime||0;v.src=q==="4k"?SCENES[i].hd4k:SCENES[i].web;v.onloadedmetadata=()=>{v.currentTime=Math.min(t,v.duration||t);if(!paused)v.play().catch(()=>{});};});});
+function openLb(i){lbI=(i+SCENES.length)%SCENES.length;const s=SCENES[lbI];lbS.innerHTML=`<video controls autoplay muted loop playsinline poster="${s.still}" src="${s.hd4k}"></video>`;lb.classList.add("open");}
+prevImg.onclick=()=>{lbS.innerHTML='<img src="preview.png" />';lb.classList.add("open");};
+function closeLb(){lbS.innerHTML="";lb.classList.remove("open");}
+lbC.onclick=closeLb; lbP.onclick=()=>openLb(lbI-1); lbN.onclick=()=>openLb(lbI+1);
+lb.onclick=e=>{if(e.target===lb)closeLb();};
+document.onkeydown=e=>{if(!lb.classList.contains("open"))return;if(e.key==="Escape")closeLb();if(e.key==="ArrowLeft")openLb(lbI-1);if(e.key==="ArrowRight")openLb(lbI+1);};
+</script></body></html>
